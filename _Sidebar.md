@@ -8,4 +8,4 @@ Table of contents:
   * [zpl_gl3w_gen.py](zpl_gl3w_gen)
 * [Frequently asked questions](faq)
 * [How to contribute?](contrib)
-* [Example page on how to document modules](examplara)
+* [Example page on how to document modules](Example_Module)
