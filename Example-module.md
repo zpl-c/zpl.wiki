@@ -1,8 +1,8 @@
-# Test module
 This module takes care of testing feature X which enhances the ability to do Y based on Z conditions.
 
-## Methods
-### zpl_foo
+# Methods
+
+## zpl_foo
 Handles X operations before triggering event Y.
 
 **Takes**:
@@ -15,7 +15,7 @@ Handles X operations before triggering event Y.
 
 **Returns**: `void`
 
-### zpl_bar
+## zpl_bar
 Triggers event X
 
 **Takes**:
@@ -28,7 +28,7 @@ Triggers event X
 
 **Returns**: `float` magnitude of Z during X.
 
-## Example
+# Example
 ```c
 b32 handle_rules(char c) {
     if (c == 'a') return 1;
