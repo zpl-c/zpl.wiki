@@ -4,6 +4,7 @@ This module takes care of testing feature X which enhances the ability to do Y b
 ## Methods
 ### zpl_foo
 Handles X operations before triggering event Y.
+
 **Takes**:
 
 |  Type  |  Name  |  Extra  |
@@ -16,6 +17,7 @@ Handles X operations before triggering event Y.
 
 ### zpl_bar
 Triggers event X
+
 **Takes**:
 
 |  Type  |  Name  |  Extra  |
