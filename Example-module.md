@@ -1,5 +1,10 @@
 This module takes care of testing feature X which enhances the ability to do Y based on Z conditions.
 
+# Switches
+| Name | Desc |
+| ---- | ---- |
+| ZPL_FOO_SLOW | Enables slow-motion foo mode. |
+
 # Methods
 
 ## zpl_foo
