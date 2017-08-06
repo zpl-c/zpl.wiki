@@ -79,7 +79,7 @@ u32* | dest
 i32 | dest_w
 i32 | dest_h
 i32 | blur_iter | If 0, disables blur post-processing
-u32* | blur_mem | Temporary buffer used by the blur process. (allocated to dest_w*dest_h*bpp !)
+u32* | blur_mem | Temporary buffer used by the blur process. (allocated to `dest_w*dest_h*bpp` !)
 
 ## zpli_rgb_resize
 
