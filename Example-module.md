@@ -5,6 +5,16 @@ This module takes care of testing feature X which enhances the ability to do Y b
 | ---- | ---- |
 | ZPL_FOO_SLOW | Enables slow-motion foo mode. |
 
+# Structures
+
+## zpl_foo_t
+Defines handles to random events
+```c
+typedef struct zpl_foo_t {
+    i32 x,y,z; // Handles random events for the handles used by handlers that handle handles.
+} zpl_foo_t;
+```
+
 # Methods
 
 ## zpl_foo
